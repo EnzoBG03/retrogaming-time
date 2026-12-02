@@ -12,8 +12,9 @@ export default function Futur() {
         <p>Avec l'amélioration continue des réalités virtuelle et augmentée, on peut imaginer une intégration des éléments principaux du rétrogaming dans un environnement technologique de haut niveau, avec des interactions de plus en plus réalistes.</p>
         <p>Vous devez sans doute connaître les plateformes de streaming qui alimentent nos vies. Imaginez un peu une plateforme entièrement dédiée au rétrogaming, avec un choix de
           jeux à en faire pâlir les joueurs ; ce serait incroyable, non ?</p>
-        <p>L'intelligence artificielle connaît une progression affolante ces dernières années : cela pourrait profiter aux <i>rétrogamers</i>, qui auraient l'occasion de développer de nouvelles fonctionnalités intelligentes (imaginez qu'on puisse personnaliser les dialogues dans une partie de GTA !).</p>
-        <p>Pour les jeux en eux-mêmes, la communauté acquiert de plus en plus de compétences ; la création de "mods", d'extensions et d'émulateurs plus performants devient de plus en plus envisageable.</p>
+        <p>L'intelligence artificielle connaît une progression affolante ces derniers mois : les <i>rétrogamers</i> en profitent, et ont l'occasion de développer de nouvelles fonctionnalités intelligentes (imaginez pouvoir personnaliser les dialogues dans GTA !).</p>
+        <p>Pour les jeux en eux-mêmes, la communauté acquiert de plus en plus de compétences ; la création de "mods", d'extensions et d'émulateurs plus performants devient de plus en plus impressionnante.</p>
+        <p>Par ailleurs, l'IA permet aux passionnés ayant un minimum de compétences de "recompiler" certains jeux rétros : cela signifie que le code d'un jeu est traduit afin qu'il puisse s'exécuter nativement sur un PC moderne, tout en bénéficiant de graphismes nettement améliorés.</p>
         <p>Enfin, le rétrogaming pourrait s'ancrer encore plus dans la culture d'aujourd'hui ; même si cela paraît peu probable, on pourrait avoir des cours concernant les effets des jeux rétro sur notre société.</p>
       </div>
       <div className="illustrations">
