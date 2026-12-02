@@ -104,7 +104,7 @@ export default function Accueil() {
         <div style={{ width: '100%', textAlign: 'center' }}>
           {etape === 'grand' && (
             <button id="termine" type="button" onClick={terminer}>
-              J'ai récupéré le champignon !
+              Champignon obtenu !
             </button>
           )}
         </div>
@@ -122,7 +122,7 @@ export default function Accueil() {
           </i>{' '}
           se sont cachés un peu partout dans les différentes sections de ce site. Saurez-vous les retrouver ?
         </h3>
-        <h3>(Par exemple, aidez Mario à récupérer ce champignon sans heurter un Goomba. Vous savez comment vous en débarasser, n'est-ce pas ?)</h3>
+        <h3>(Par exemple, aidez Mario à obtenir ce champignon sans heurter un Goomba. Vous savez comment les éliminer, n'est-ce pas ?)</h3>
         <h3 id="branche" style={{ marginTop: '2rem' }}>Il ne reste plus qu'à vous souhaiter une bonne lecture !</h3>
         <img src={asset('Images/Page - Accueil/Manette SNES.png')} alt="Manette SNES"
              style={{ width: 350, marginTop: '0.5rem' }} />
